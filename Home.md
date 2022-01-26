@@ -1,6 +1,6 @@
 Full setup has been simplified as much as possible.
 
-When launching the app, only the main switch is required. See the first post for what each does. Once you've provided overlay permission, turning on the screen with the device closed launches the app. That's it. No widget selection. Nothing to replace.
+When launching the app, only the main switch is required. See [here](https://forum.xda-developers.com/t/samsprung-tooui-cover-screen-as-dex-android-11-12.4328953/post-85582493) for what each does. Once you've provided overlay permission, turning on the screen with the device closed launches the app. That's it. No widget selection. Nothing to replace.
 
 The extended menu in the app has issue reporting, build info, and donation options. They are options. No feature is paid.
 
