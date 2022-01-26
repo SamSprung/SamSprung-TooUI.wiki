@@ -12,6 +12,6 @@ If the menu appears to stop coming up, turn the screen off and back on. This wil
 
 The general idea is to opening the navigation bar is to swipe up from the bottom casually. No need to try to start a fire. Pull it up, not throw it. That reveals the menu.
 
-The stacked button is the app drawer (on the left). The home button takes you back to the home screen for the stock widget (and the menu is available again). The far right button will simulate pressing the system back navigation button with accessibility allowed.
+The stacked button is the app drawer (on the left). The home button takes you back to the home screen for the stock widget (navigation is hidden again). The far right button will simulate pressing the system back navigation button (requires accessibility).
 
-Clicking the "SamSprung" logo will shut the drawer because trying to close it doesn't even compare to the tiny swipe area to open it.
+Clicking the "SamSprung" logo will shut the drawer because trying to drag it closed is not something done easily.
