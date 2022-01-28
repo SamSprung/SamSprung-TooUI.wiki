@@ -22,7 +22,7 @@ Clicking the "SamSprung" logo will shut the drawer because trying to drag it clo
 
 Make sure accessibility is enabled. That will reveal a button to enable the keyboard. Do NOT set the keyboard as default. All you need to do is flip the switch to make it enabled.
 
-Enabling the keyboard stashes your current selection. If you install a new keyboard or set a new default, clicking the keyboard option and simply backing out with store the new default. This was, after hours of testing, the only reliable way to always return to your existing keyboard.
+The keyboard button also stashes your current default. If you install a new keyboard or set a new default, clicking the keyboard option and simply backing out with store the new default. This was, after hours of testing, the only reliable way to always return to your existing keyboard.
 
 Close the cover, go to the app list, click a text box (or don't if you don't normally need to do that first), swipe up the menu and click the keyboard button.
 
