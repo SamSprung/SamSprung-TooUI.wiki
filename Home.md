@@ -1,4 +1,4 @@
-Full setup has been simplified as much as possible.
+## Initial SamSprung Setup
 
 When launching the app, only the main switch is required. See [here](https://forum.xda-developers.com/t/samsprung-tooui-cover-screen-as-dex-android-11-12.4328953/post-85582493) for what each does. Once you've provided overlay permission, turning on the screen with the device closed launches the app. That's it. No widget selection.
 
@@ -10,8 +10,20 @@ App updates only happen from the main window. If you have an issue or happen to 
 
 If the menu appears to stop coming up, turn the screen off and back on. This will force a restart of the service. It doesn't happen often, but is entirely possible that the service is killed by the system.
 
+## SamSprung Basic Usage
+
 The general idea is to opening the navigation bar is to swipe up from the bottom casually. No need to try to start a fire. Pull it up, not throw it. That reveals the menu.
 
 The stacked button is the app drawer (on the left). The home button takes you back to the home screen for the stock widget (navigation is hidden again). The far right button will simulate pressing the system back navigation button (requires accessibility).
 
 Clicking the "SamSprung" logo will shut the drawer because trying to drag it closed is not something done easily.
+
+## SamSprung Keyboard
+
+Make sure accessibility is enabled. That will reveal a button to enable the keyboard. Do NOT set the keyboard as default. All you need to do is flip the switch to make it enabled.
+
+Enabling the keyboard stashes your current selection. If you install a new keyboard or set a new default, clicking the keyboard option and simply backing out with store the new default. This was, after hours of testing, the only reliable way to always return to your existing keyboard.
+
+Close the cover, go to the app list, click a text box (or don't if you don't normally need to do that first), swipe up the menu and click the keyboard button.
+
+Swipe the keyboard left or right to dismiss it. Open it again with the button. Enjoy typing.
