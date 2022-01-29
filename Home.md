@@ -26,4 +26,4 @@ The keyboard button also stashes your current default. If you install a new keyb
 
 Close the cover, go to the app list, click a text box (or don't if you don't normally need to do that first), swipe up the menu and click the keyboard button.
 
-Swipe the keyboard right for the number pad, left to return, and down to close. Open it again with the menu. Enjoy typing.
+Swipe the keyboard right for the number pad, left to return, and down to close. Open it again with the menu.
