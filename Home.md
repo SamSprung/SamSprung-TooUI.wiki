@@ -25,3 +25,11 @@ Make sure accessibility is enabled. That will reveal a button to enable the keyb
 The keyboard button also stashes your current default. If you install a new keyboard or set a new default, clicking the keyboard option and simply backing out with store the new default. This was, after hours of testing, the only reliable way to always return to your existing keyboard.
 
 Close the cover, go to an app, click a text box, and start typing. Swipe the keyboard right for the number pad, left to return, and down to dismiss. It works much like the stock Android keyboard, only smaller.
+
+## Widget Panels
+
+Open the app drawer using the navigation menu. Swipe from the top to the bottom to display the widget pages. Add a widget using the initial menu or by long pressing on an empty area.
+
+Long pressing a widget will allow moving it. Dragging it to the bottom right corner will delete it completely.
+
+There are 3 pages that can be swapped by swiping left or right. Swiping up on any of the widget pages will once again reveal the app drawer.
