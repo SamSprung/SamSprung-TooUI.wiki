@@ -28,8 +28,8 @@ Close the cover, go to an app, click a text box, and start typing. Swipe the key
 
 ## Widget Panels
 
-Open the app drawer using the navigation menu. Swipe from the top to the bottom to display the widget pages. Add a widget using the initial menu or by long pressing on an empty area.
+Open the app drawer using the navigation menu. Swipe from the top to the bottom to display the widget pages. Add a widget by long pressing on an empty area. The widget menu will be displayed if no wigits were loaded.
 
-Long pressing a widget will allow moving it. Dragging it to the bottom right corner will delete it completely.
+Long pressing a widget will allow moving it. Dragging it to the bottom right corner will delete it completely. The trash can icon will turn red to notify you a widget will be deleted.
 
-There are 3 pages that can be swapped by swiping left or right. Swiping up on any of the widget pages will once again reveal the app drawer.
+There are 3 pages that can be swapped by swiping left or right. Swiping up on any of the widget pages will close the widget pages and once again reveal the app drawer.
