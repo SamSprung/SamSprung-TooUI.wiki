@@ -26,7 +26,7 @@ The keyboard button also stashes your current default. If you install a new keyb
 
 Close the cover, go to an app, click a text box, and start typing. Swipe the keyboard right for the number pad, left to return, and down to dismiss. It works much like the stock Android keyboard, only smaller.
 
-## Widget Panels
+## System Widget Panels
 
 Open the app drawer using the navigation menu. Swipe from the top to the bottom to display the widget pages. Add a widget by long pressing on an empty area. The widget menu will be displayed if no wigits were loaded.
 
