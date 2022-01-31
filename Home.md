@@ -24,4 +24,4 @@ Make sure accessibility is enabled. That will reveal a button to enable the keyb
 
 The keyboard button also stashes your current default. If you install a new keyboard or set a new default, clicking the keyboard option and simply backing out with store the new default. This was, after hours of testing, the only reliable way to always return to your existing keyboard.
 
-Close the cover, go to an app, click a text box, and start typing. Swipe the keyboard right for the number pad, left to return, and down to dismiss.
+Close the cover, go to an app, click a text box, and start typing. Swipe the keyboard right for the number pad, left to return, and down to dismiss. It works much like the stock Android keyboard, only smaller.
