@@ -4,6 +4,8 @@ Welcome to the original Z Flip 3 launcher. Now a complete home experience on the
 
 When launching the app, only the main switch is required. Once you've provided overlay permission, turning on the screen with the device closed launches the app. That's it. No widget selection.
 
+### Permissions
+
 Accessibility will allow the navigation buttons and keyboard to function, along with providing notifications on the app drawer. The accessibility service is strictly designed to display notifications. All other accessibility actions are one way and do not read any information from the device.
 
 Enabling accessibility will reveal the "Keyboard (IME)" settings. This is used to enable the onscreen keyboard. It only needs to be enabled as an option. It is not recommended to set it as default.
@@ -13,6 +15,8 @@ Notifications will enable the Android notification listener service. This is a p
 Usage statistics will allow the drawer to sort the app list by most recently used apps. This is done based on the last hour. When enabling this option, you will see your most recently used apps move to the bottom of the list on the bottom of the page.
 
 Write settings allows launching apps that would otherwise crash due to incompatible configurations. All workarounds used are meant to be temporary and are reset whenever they are no longer required.
+
+### UI Options
 
 The toggle button allows customizing the drawer as a list with text or a grid of icons. Click the button to swap between options.
 
