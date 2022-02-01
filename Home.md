@@ -1,35 +1,61 @@
+Welcome to the original Z Flip 3 launcher. Now a complete home experience on the cover screen.
+
 ## Initial SamSprung Setup
 
-When launching the app, only the main switch is required. See [here](https://forum.xda-developers.com/t/samsprung-tooui-cover-screen-as-dex-android-11-12.4328953/post-85582493) for what each does. Once you've provided overlay permission, turning on the screen with the device closed launches the app. That's it. No widget selection.
+When launching the app, only the main switch is required. Once you've provided overlay permission, turning on the screen with the device closed launches the app. That's it. No widget selection.
 
-The extended menu in the app has issue reporting, build info, and donation options. They are options. No feature is paid. If your issue does not cause a crash, sending a blank report won't solve it.
+Accessibility will allow the navigation buttons and keyboard to function, along with providing notifications on the app drawer. The accessibility service is strictly designed to display notifications. All other accessibility actions are one way and do not read any information from the device.
 
-The list of apps are the ones that will be in your app list. Toggle to hide. The cover launcher updates with install and uninstall actions. Apps are shown by default.
+Enabling accessibility will reveal the "Keyboard (IME)" settings. This is used to enable the onscreen keyboard. It only needs to be enabled as an option. It is not recommended to set it as default.
 
-App updates only happen from the main window. If you have an issue or happen to be bored, there is likely an update. Installing will restart the app and resume cover functionality.
+Notifications will enable the Android notification listener service. This is a public, but extremely unreliable, method to retrieve notification content and interact with it. This service cooperates with accessibility to provide reliable notifications.
 
-If the menu appears to stop coming up, turn the screen off and back on. This will force a restart of the service. It doesn't happen often, but is entirely possible that the service is killed by the system.
+Usage statistics will allow the drawer to sort the app list by most recently used apps. This is done based on the last hour. When enabling this option, you will see your most recently used apps move to the bottom of the list on the bottom of the page.
 
-## SamSprung Basic Usage
+Write settings allows launching apps that would otherwise crash due to incompatible configurations. All workarounds used are meant to be temporary and are reset whenever they are no longer required.
 
-The general idea to opening the navigation bar is to swipe up from the bottom casually. No need to try to start a fire. Pull it up, not throw it. That reveals the menu.
+The toggle button allows customizing the drawer as a list with text or a grid of icons. Click the button to swap between options.
 
-The mohawk button is the app drawer (on the left). The home button takes you back to the home screen for the stock widget (navigation is hidden again). The far right button will simulate pressing the system back navigation button (requires accessibility).
+The color bar is a theme option. Click the bar to reveal the sliders and customize your theme. There are no preset themes. The color you choose will be used throughout the various menus and icons of the cover interface.
 
-Clicking the "SamSprung" logo will shut the drawer because trying to drag it closed is not something done easily.
+If storage permission is provided, your wallpaper will also be used as a background in both the settings page and on the cover screen. This allows you to retain the personalization you've already done.
+
+The list of apps are the ones that will be in your drawer. Toggle to hide. The app lists update with install and uninstall actions, so they will always remain current. Apps are shown by default, so return any time to hide them.
+
+App updates only happen from the app settings page. If you have an issue or happen to be bored, there is likely an update. Installing will restart the app and resume cover functionality.
+
+## SamSprung Navigation
+
+Swipe up on the cover screen to reveal the navigation bar. There will be three buttons. 
+
+The first (and the app icon) is the app drawer. Opening the app drawer will show your installed apps, but also includes a sliding drawer of its own. This drawer is where notifications are displayed and provides access to a collection of quick toggles. Toggle state is reflected on the drawer, along with the time and battery level for the device.
+
+The second (the house) is the home button. This is used from any app or the drawer to return to the stock cover screen. This is an effective means to retain access to the collection of professional widgets provided with the phone, rather than attempt to replace them with imitations.
+
+The third (the arrow) is the back button. This can be used to simulate pressing the system button when accessibility is enabled. Without accessibility, it will simply return the app in use to a fresh launch state.
+
+Clicking the "SamSprung" text will shut the drawer.
+
+Opening the phone while viewing an app will resume the app on screen. Exiting an app by returning to the drawer, home, or turning off the screen will place the app in the background. It can still be resumed through the recents button on the main screen.
 
 ## SamSprung Keyboard
 
-Make sure accessibility is enabled. That will reveal a button to enable the keyboard. Do NOT set the keyboard as default. All you need to do is flip the switch to make it enabled.
+Close the cover, go to an app, click a text box, and start typing. It works much like the stock Android keyboard, only smaller.
 
-The keyboard button also stashes your current default. If you install a new keyboard or set a new default, clicking the keyboard option and simply backing out with store the new default. This was, after hours of testing, the only reliable way to always return to your existing keyboard.
+Use the direction keys at the bottom to swap between letters and the number pad. Additional pages will be added in future releases.
 
-Close the cover, go to an app, click a text box, and start typing. Use the direction keys to swap between letters and the number pad or press the X at the bottom to close. It works much like the stock Android keyboard, only smaller.
+Press the X at the bottom to close.
 
 ## System Widget Panels
 
-Open the app drawer using the navigation menu. Swipe from the top to the bottom to display the widget pages. Add a widget by long pressing on an empty area. The widget menu will be displayed if no wigits were loaded.
+The widget panels are launched from the drawer. Swipe from the top to the bottom to display the widget pages. Add a widget by long pressing on an empty area.
 
 Long pressing a widget will allow moving it. Dragging it to the bottom right corner will delete it completely. The trash can icon will turn red to notify you a widget will be deleted.
 
-There are 3 pages that can be swapped by swiping left or right. Swiping up on any of the widget pages will close the widget pages and once again reveal the app drawer.
+There are 3 pages that can be swapped by swiping left or right. Each can have it's own widget(s). These widgets are the same ones that can be added to thee main screen.
+
+Swiping up on any of the widget pages will close the widget pages and once again reveal the app drawer. The widget panels will remain the default view when turning off the screen.
+
+## Closing Remarks
+
+There are a number of other features that are not visible when using SamSprung, but play a large role in making it run. These features, some proprietary, have all been written over the last year. The project was originally released as a completely open source download, but has since become privately sourced. While it remains free, the source has been withheld due to suspected abuse of the licensing. There is no shame in selling something that improves upon it. After all, many paid apps started with a tutorial. Credit where credit is due. 
