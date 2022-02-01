@@ -62,4 +62,6 @@ Swiping up on any of the widget pages will close the widget pages and once again
 
 ## Closing Remarks
 
-There are a number of other features that are not visible when using SamSprung, but play a large role in making it run. These features, some proprietary, have all been written over the last year. The project was originally released as a completely open source download, but has since become privately sourced. While it remains free, the source has been withheld due to suspected abuse of the licensing. There is no shame in selling something that improves upon it. After all, many paid apps started with a tutorial. Credit where credit is due. 
+There are a number of other features that are not visible when using SamSprung, but play a large role in making it run. These features, some proprietary, have all been written over the last year. 
+
+The project was originally released as a completely open source download, but has since become privately sourced. While it remains free, the source has been withheld due to suspected abuse of the licensing. There is no shame in selling something that improves upon it. After all, many paid apps started with a tutorial. Credit where credit is due. 
