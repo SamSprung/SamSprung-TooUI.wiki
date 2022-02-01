@@ -8,7 +8,9 @@ The extended menu (3 dots) next to the main toggle includes support options, bot
 
 Before reporting an issue, please make sure to install any pending updates. This can be done simply by launching the settings page. A popup will appear if there is a new update. The app (and cover overlay) will resume once it is installed.
 
-There are two methods to donate to development. Donations are completely optional, but are greatly appreciated and fund the creation of new features. Please keep in mind that many of these features are the driving motivation for other apps, too.
+PayPal and Google Play donations are accepted. Donations are completely optional, but are greatly appreciated and fund the creation of new features. Please keep in mind that many of these features are the driving motivation for other apps, too.
+
+The final menu item is the current version identifier. This item does not perform any special actions.
 
 ### Permissions
 
