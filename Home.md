@@ -4,13 +4,19 @@ Welcome to the original Z Flip 3 launcher. Now a complete home experience on the
 
 When launching the app, only the main switch is required. Once you've provided overlay permission, turning on the screen with the device closed launches the app. That's it. No widget selection.
 
+The extended menu (3 dots) next to the main toggle includes support options, both for supporting the developer and getting support yourself. 
+
+Before reporting an issue, please make sure to install any pending updates. This can be done simply by launching the settings page. A popup will appear if there is a new update. The app (and cover overlay) will resume once it is installed.
+
+There are two methods to donate to development. Donations are completely optional, but are greatly appreciated and fund the creation of new features. Please keep in mind that many of these features are the driving motivation for other apps, too.
+
 ### Permissions
 
 Accessibility will allow the navigation buttons and keyboard to function, along with providing notifications on the app drawer. The accessibility service is strictly designed to display notifications. All other accessibility actions are one way and do not read any information from the device.
 
 Enabling accessibility will reveal the "Keyboard (IME)" settings. This is used to enable the onscreen keyboard. It only needs to be enabled as an option. It is not recommended to set it as default.
 
-Notifications will enable the Android notification listener service. This is a public, but extremely unreliable, method to retrieve notification content and interact with it. This service cooperates with accessibility to provide reliable notifications.
+Notifications will enable the Android notification listener service. This is a lightweight, but extremely unreliable, method to retrieve notification content and interact with it. This service cooperates with accessibility to provide reliable notifications.
 
 Usage statistics will allow the drawer to sort the app list by most recently used apps. This is done based on the last hour. When enabling this option, you will see your most recently used apps move to the bottom of the list on the bottom of the page.
 
@@ -25,8 +31,6 @@ The color bar is a theme option. Click the bar to reveal the sliders and customi
 If storage permission is provided, your wallpaper will also be used as a background in both the settings page and on the cover screen. This allows you to retain the personalization you've already done.
 
 The list of apps are the ones that will be in your drawer. Toggle to hide. The app lists update with install and uninstall actions, so they will always remain current. Apps are shown by default, so return any time to hide them.
-
-App updates only happen from the app settings page. If you have an issue or happen to be bored, there is likely an update. Installing will restart the app and resume cover functionality.
 
 ## SamSprung Navigation
 
