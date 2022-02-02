@@ -36,13 +36,15 @@ The list of apps are the ones that will be in your drawer. Toggle to hide. The a
 
 ## SamSprung Navigation
 
-Swipe up on the cover screen to reveal the app drawer. Much of the interface is obvious, but there are some gestures.
+Swipe up on the cover screen to reveal the app drawer. Much of the interface is obvious, but there are also some gestures.
 
-Swipe right to left to open the widget panels. From the widget panel page, swipe up to open the app drawer again.
+Swipe right to left to open the widget panels. From the widget panel page, swipe up to open the app drawer again. More information about the widget panel is included in the dedicated section below.
 
-Swipe left to reveal search. Once search is shown, swipe in either direction to dismiss it.
+Swipe left to right to reveal search. Once search is shown, swipe in either direction to clear the search and dismiss it. Tapping on the search bar will open the keyboard if accessibility has been enabled.
 
-Swipe down to close the app drawer and return to the stock launcher view. Swipe up to return any time.
+Swipe down to close the app drawer and return to the stock launcher view. This allows accessing the stock home screen and widgets. Swipe up at any time to return to the app drawer.
+
+## App Navigation Bar
 
 When launching an app, a navigation bar becomes available. Swipe up from the bottom to reveal the three buttons. 
 
