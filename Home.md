@@ -36,7 +36,15 @@ The list of apps are the ones that will be in your drawer. Toggle to hide. The a
 
 ## SamSprung Navigation
 
-Swipe up on the cover screen to reveal the navigation bar. There will be three buttons. 
+Swipe up on the cover screen to reveal the app drawer. Much of the interface is obvious, but there are some gestures.
+
+Swipe right to left to open the widget panels. From the widget panel page, swipe up to open the app drawer again.
+
+Swipe left to reveal search. Once search is shown, swipe in either direction to dismiss it.
+
+Swipe down to close the app drawer and return to the stock launcher view. Swipe up to return any time.
+
+When launching an app, a navigation bar becomes available. Swipe up from the bottom to reveal the three buttons. 
 
 The first (and the app icon) is the app drawer. Opening the app drawer will show your installed apps, but also includes a sliding drawer of its own. This drawer is where notifications are displayed and provides access to a collection of quick toggles. Toggle state is reflected on the drawer, along with the time and battery level for the device.
 
@@ -44,7 +52,7 @@ The second (the house) is the home button. This is used from any app or the draw
 
 The third (the arrow) is the back button. This can be used to simulate pressing the system button when accessibility is enabled. Without accessibility, it will simply return the app in use to a fresh launch state.
 
-Clicking the "SamSprung" text will shut the drawer.
+Clicking the "SamSprung" text will shut the navigation bar.
 
 Opening the phone while viewing an app will resume the app on screen. Exiting an app by returning to the drawer, home, or turning off the screen will place the app in the background. It can still be resumed through the recents button on the main screen.
 
