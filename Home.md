@@ -44,6 +44,12 @@ Swipe left to right to reveal search. Once search is shown, swipe in either dire
 
 Swipe down to close the app drawer and return to the stock launcher view. This allows accessing the stock home screen and widgets. Swipe up at any time to return to the app drawer.
 
+The app drawer includes a status bar, but it has been placed on thee bottom. Slide this bar up to reveal a collection of quick toggles and notifications.
+
+The quick toggles, in order of appearance, are WiFi, Bluetooth, NFC, sound, do not disturb (DnD), and flashlight. Clicking any one of the toggles will change its current state or provide the necessary options to do so.
+
+Notifications can be clicked to open the activity assigned to them or long clicked to dismiss them. This will dismiss them from the main status bar, too. Keep that in mind before dismissing anything important.
+
 ## App Navigation Bar
 
 When launching an app, a navigation bar becomes available. Swipe up from the bottom to reveal the three buttons. 
