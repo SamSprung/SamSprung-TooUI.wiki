@@ -38,7 +38,7 @@ The list of apps are the ones that will be in your drawer. Toggle to hide. The a
 
 Swipe up on the cover screen to reveal the app drawer. Much of the interface is obvious, but there are also some gestures.
 
-Swipe right to left to open the widget panels. From the widget panel page, swipe up to open the app drawer again. More information about the widget panel is included in the dedicated section below.
+Swipe right to left to open the widget panels. From the widget panel page, long press and select the * Exit Panels * item to return to the app drawer. More information about the widget panel is included in the section below.
 
 Swipe left to right to reveal search. Once search is shown, swipe in either direction to clear the search and dismiss it. Tapping on the search bar will open the keyboard if accessibility has been enabled.
 
@@ -68,13 +68,13 @@ Press the X at the bottom to close.
 
 ## System Widget Panels
 
-The widget panels are launched from the drawer. Swipe from the top to the bottom to display the widget pages. Add a widget by long pressing on an empty area.
+The widget panels are launched from the drawer. Swipe from left to right to display the widget pages. Add a widget by long pressing on an empty area or use * Exit Panels * to return to the drawer.
 
 Long pressing a widget will allow moving it. Dragging it to the bottom right corner will delete it completely. The trash can icon will turn red to notify you a widget will be deleted.
 
 There are 3 pages that can be swapped by swiping left or right. Each can have it's own widget(s). These widgets are the same ones that can be added to thee main screen.
 
-Swiping up on any of the widget pages will close the widget pages and once again reveal the app drawer. The widget panels will remain the default view when turning off the screen.
+The widget panels will remain the default view when turning off the screen. You must use the * Exit Panels * item to return to the app drawer and / or the stock launcher.
 
 ## Closing Remarks
 
