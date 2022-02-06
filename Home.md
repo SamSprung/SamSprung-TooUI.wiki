@@ -46,7 +46,7 @@ Swipe down to close the app drawer and return to the stock launcher view. This a
 
 The app drawer includes a status bar, but it has been placed on thee bottom. Slide this bar up to reveal a collection of quick toggles and notifications.
 
-The quick toggles, in order of appearance, are WiFi, Bluetooth, NFC, sound, do not disturb (DnD), and flashlight. Clicking any one of the toggles will change its current state or provide the necessary options to do so.
+The quick toggles, in order of appearance, are WiFi / Data, Bluetooth, NFC, sound, do not disturb (DnD), and flashlight. Clicking any one of the toggles will change its current state or provide the necessary options to do so.
 
 Notifications can be clicked to open the activity assigned to them or long clicked to dismiss them. This will dismiss them from the main status bar, too. Keep that in mind before dismissing anything important.
 
