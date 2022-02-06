@@ -78,9 +78,9 @@ The widget panels are launched from the drawer. Swipe from left to right to disp
 
 Long pressing a widget will allow moving it. Dragging it to the bottom right corner will delete it completely. The trash can bar will turn red to notify you a widget will be deleted.
 
-There are 3 pages that can be swapped by swiping left or right. Each can have it's own widget(s). These widgets are the same ones that can be added to thee main screen.
+There are 3 pages that can be swapped by swiping left or right. Each can have it's own widget(s). These widgets are the same ones that can be added to the main screen.
 
-Long click the widget button to return to the app drawer. When turning off the screen, the widget panels will also close and return to the default app drawer bar.
+Long click the widget button to return to the app drawer. When turning off the screen, you will automatically return to the default app drawer bar.
 
 ## Closing Remarks
 
