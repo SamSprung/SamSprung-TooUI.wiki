@@ -38,7 +38,7 @@ The list of apps are the ones that will be in your drawer. Toggle to hide. The a
 
 Swipe up on the cover screen to reveal the app drawer. Much of the interface is obvious, but there are also some gestures.
 
-Swipe right to left to open the widget panels. From the widget panel page, long press and select the * Exit Panels * item to return to the app drawer. More information about the widget panel is included in the section below.
+Swipe right to left to open the widget panels. From the widget panel page, long press either button to exit the widget pages. More information about the widget panel is included in the section below.
 
 Swipe left to right to reveal search. Once search is shown, swipe in either direction to clear the search and dismiss it. Tapping on the search bar will open the keyboard if accessibility has been enabled.
 
