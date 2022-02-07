@@ -74,13 +74,15 @@ Press the X at the bottom to close.
 
 ## System Widget Panels
 
-The widget panels are launched from the drawer. Swipe from left to right to display the widget pages. Add a widget by long pressing on an empty area or tap the widget button in the top right.
+The widget panels are launched from the drawer. Swipe from right to left to display the widget pages. 
 
-Long pressing a widget will allow moving it. Dragging it to the bottom right corner will delete it completely. The trash can bar will turn red to notify you a widget will be deleted.
+Add a widget by clicking the widget button in the top right. Click a preview and it will be added to the current page (or next page if the current one is occupied).
 
-There are 3 pages that can be swapped by swiping left or right. Each can have it's own widget(s). These widgets are the same ones that can be added to the main screen.
+Click the trash can in the bottom right to delete the current widget. Views lock into place, so there is little risk of accidentally deleting a widget on any other page.
 
-Long click the widget button to return to the app drawer or turn off the screen and you will automatically be returned to the default app drawer bar.
+Long click the widget button to return to the app drawer or long click the delete button to return to the stock launcher with the app drawer closed. Turning off the screen will also exit the widget pages.
+
+Scroll between widgets by swiping right or left. There are as many pages as you can add widgets, but memory will eventually run out. All widgets are saved between uses.
 
 ## Closing Remarks
 
