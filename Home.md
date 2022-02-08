@@ -2,6 +2,8 @@ Welcome to the original Z Flip 3 launcher. Now a complete home experience on the
 
 ## Initial SamSprung Setup
 
+If you would like to prevent incompatibility with the Settings app, Developer Options provides a toggle to allow overlays. This presents some risk for untrustworthy apps to interact with your device settings and should only be enabled if you trust all apps with overlay permission.
+
 When launching the app, only the main switch is required. Once you've provided overlay permission, turning on the screen with the device closed launches the app. That's it. No widget selection.
 
 The extended menu (3 dots) next to the main toggle includes support options, both for supporting the developer and getting support yourself. 
