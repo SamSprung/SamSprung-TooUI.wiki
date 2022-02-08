@@ -88,6 +88,8 @@ Scroll between widgets by swiping right or left. There are as many pages as you 
 
 ## Closing Remarks
 
+This app has only one paid feature. Donators can submit issues directly from the menu with a logcat already attached. This would have been a great way to provide better support for everyone, but it was abused. The reality is that paying users take such things a little more seriously than someone passing though.
+
 There are a number of other features that are not visible when using SamSprung, but play a large role in making it run. These features, some proprietary, have all been written over the last year. 
 
 The project was originally released as a completely open source download, but has since become privately sourced. While it remains free, the source has been withheld due to suspected abuse of the licensing. There is no shame in selling something that improves upon it. After all, many paid apps started with a tutorial. Credit where credit is due. 
