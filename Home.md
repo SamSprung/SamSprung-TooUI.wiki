@@ -20,7 +20,7 @@ Accessibility will allow the navigation buttons and keyboard to function, along 
 
 Enabling accessibility will reveal the "Keyboard (IME)" settings. This is used to enable the onscreen keyboard. It only needs to be enabled as an option. It is not recommended to set it as default.
 
-Notifications will enable the Android notification listener service. This is a lightweight, but extremely unreliable, method to retrieve notification content and interact with it. This service cooperates with accessibility to provide reliable notifications.
+Notifications will enable the Android notification listener service. This is a lightweight and recently reliable method to retrieve notification content and interact with it. This service cooperates with accessibility to provide better notifications.
 
 Usage statistics will allow the drawer to sort the app list by most recently used apps. This is done based on the last hour. When enabling this option, you will see your most recently used apps move to the bottom of the list on the bottom of the page.
 
@@ -42,7 +42,7 @@ Swipe up on the cover screen to reveal the app drawer. Much of the interface is 
 
 Swipe right to left to open the widget panels. From the widget panel page, long press either button to exit the widget pages. More information about the widget panel is included in the section below.
 
-Swipe left to right to reveal search. Once search is shown, swipe in either direction to clear the search and dismiss it. Tapping on the search bar will open the keyboard if accessibility has been enabled.
+Swipe left to right to reveal search, if accessibility in enabled. Once search results are shown, swipe in either direction to clear the search. Close the search by pressing the "DONE" button on the keyboard.
 
 Swipe down to close the app drawer and return to the stock launcher view. This allows accessing the stock home screen and widgets. Swipe up at any time to return to the app drawer.
 
@@ -50,7 +50,7 @@ The app drawer includes a status bar, but it has been placed on thee bottom. Sli
 
 The quick toggles, in order of appearance, are WiFi / Data, Bluetooth, NFC, sound, do not disturb (DnD), and flashlight. Clicking any one of the toggles will change its current state or provide the necessary options to do so.
 
-Notifications can be clicked to open the activity assigned to them or long clicked to dismiss them. This will dismiss them from the main status bar, too. Keep that in mind before dismissing anything important.
+Notifications can be long clicked to open the activity assigned to them or clicked for available actions. All actions will apply to the main status bar, too. Keep that in mind before dismissing anything important.
 
 ## App Navigation Bar
 
