@@ -52,6 +52,10 @@ The quick toggles, in order of appearance, are WiFi / Data, Bluetooth, NFC, soun
 
 Notifications can be long clicked to open the activity assigned to them or clicked for available actions. All actions will apply to the main status bar, too. Keep that in mind before dismissing anything important.
 
+There are two forms of dismissing notifications. A cancelled notification is silenced, but still considered a pending notification and may reappear later. This is what happens when swiping a notification from the list. 
+
+A notification is marked seen when it can be confirmed that the recipient was shown the notification. Clicking a notification will reveal a dismiss button, when available, that will also mark the notification as seen.
+
 ## App Navigation Bar
 
 When launching an app, a navigation bar becomes available. Swipe up from the bottom to reveal the three buttons. 
