@@ -8,7 +8,7 @@ If you would like to prevent incompatibility with Settings, Developer Options pr
 
 When launching the app, only the main switch is required. Once you've provided overlay permission, turning on the screen with the device closed launches the app. That's it. No widget selection.
 
-The extended menu (3 dots) next to the main toggle includes support options, both for supporting the developer and getting support yourself. 
+The extended menu below the main toggle includes support and donation options. The first button displays the current build number and clicking it when it turns red will install updates. The second option will save or send a logcat, depending on whether you have access to automated reports. The last two options are for PayPal and Google Play donations, respectively.
 
 Before reporting an issue, please make sure to install any pending updates. This can be done simply by launching the settings page. A popup will appear if there is a new update. The app (and cover overlay) will resume once it is installed.
 
