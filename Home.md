@@ -1,5 +1,7 @@
 Welcome to the original Z Flip 3 launcher. Now a complete home experience on the cover screen.
 
+Disclaimer: This app does not and will not run in Flex mode, as this functionality is performed through the use of a blocking view over the main screen. While a black overlay does reduce the amount of battery consumed by keeping the screen running, battery consumption in this mode is equivalent to the launcher, overlay, and main screen all running simultaneously. This is too expensive.
+
 ## Initial SamSprung Setup
 
 If you would like to prevent incompatibility with Settings, Developer Options provides a toggle to allow overlays. This presents some risk for untrustworthy apps to interact with your device settings and should only be enabled if you trust all apps with overlay permission.
