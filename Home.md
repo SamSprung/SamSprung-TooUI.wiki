@@ -1,6 +1,6 @@
 Welcome to the original Z Flip 3 launcher. Now a complete home experience on the cover screen.
 
-Disclaimer: This app does not and will not run in Flex mode, as this functionality is performed through the use of a blocking view over the main screen. While a black overlay does reduce the amount of battery consumed by keeping the screen running, battery consumption in this mode is equivalent to the cover screen with launcher and overlay running simultaneously with the main screen and any unfinished apps currently being displayed. This is too expensive.
+Disclaimer: This app does not and will not run in Flex mode, as this functionality is performed through the use of a blocking view over the main screen. While a black overlay does reduce the amount of battery consumed by keeping the screen running, battery consumption in this mode is equivalent to the cover screen with launcher and overlay running simultaneously with the main screen and any unfinished apps currently being displayed.
 
 ## Initial SamSprung Setup
 
