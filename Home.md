@@ -1,4 +1,4 @@
-Welcome to the original Z Flip 3 launcher. 
+Welcome to the original Z Flip 3 launcher.  
 Now a complete home experience on the cover screen.
 
 ## Initial SamSprung Setup
