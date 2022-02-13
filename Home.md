@@ -1,6 +1,5 @@
-Welcome to the original Z Flip 3 launcher. Now a complete home experience on the cover screen.
-
-Disclaimer: This app does not and will not run in Flex mode, as this functionality is performed through the use of a blocking view over the main screen. While a black overlay does reduce the amount of battery consumed by keeping the screen running, battery consumption in this mode is equivalent to the cover screen with launcher and overlay running simultaneously with the main screen and any unfinished apps currently being displayed.
+Welcome to the original Z Flip 3 launcher. 
+Now a complete home experience on the cover screen.
 
 ## Initial SamSprung Setup
 
@@ -94,8 +93,10 @@ Scroll between widgets by swiping right or left. There are as many pages as you 
 
 ## Closing Remarks
 
-This app has only one paid feature. Donators can submit issues directly from the menu with a logcat already attached. This would have been a great way to provide better support for everyone, but it was abused. The reality is that paying users take such things a little more seriously than someone passing though.
+This app has only one paid feature. Donators can submit issues directly from the menu with a logcat already attached.
 
 There are a number of other features that are not visible when using SamSprung, but play a large role in making it run. These features, some proprietary, have all been written over the last year. 
 
-The project was originally released as a completely open source download, but has since become privately sourced. While it remains free, the source has been withheld due to suspected abuse of the licensing. There is no shame in selling something that improves upon it. After all, many paid apps started with a tutorial. Credit where credit is due. 
+This project was originally released as a completely open source download. While it has remained free, it was privatized during a complete rebuild. The source has since been published again under the new project name.
+
+There is no shame in selling something that improves upon it. After all, many paid apps started with a tutorial. Credit where credit is due. 
