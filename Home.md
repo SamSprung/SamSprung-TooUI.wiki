@@ -19,7 +19,7 @@ The final menu item is the current version identifier. This item does not perfor
 
 ### Permissions
 
-Accessibility will allow the navigation buttons and keyboard to function, along with providing notifications on the app drawer. The accessibility service is strictly designed to display notifications. All other accessibility actions are one way and do not read any information from the device.
+Accessibility will allow the navigation buttons to function. The accessibility service is strictly designed for user-initiated navigation. All accessibility actions are one way and do not read any information from the device.
 
 Enabling accessibility will reveal the "Keyboard (IME)" settings. This is used to enable the onscreen keyboard. It only needs to be enabled as an option. It is not recommended to set it as default.
 
