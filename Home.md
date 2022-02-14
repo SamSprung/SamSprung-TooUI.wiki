@@ -73,13 +73,7 @@ Clicking the "SamSprung" text will shut the navigation bar.
 
 Opening the phone while viewing an app will resume the app on screen. Exiting an app by returning to the drawer, home, or turning off the screen will place the app in the background. It can still be resumed through the recents button on the main screen.
 
-## SamSprung Keyboard
-
-Close the cover, go to an app, click a text box, and start typing. It works much like the stock Android keyboard, only smaller.
-
-Use the direction keys at the bottom to swap between letters and the number pad. Additional pages will be added in future releases.
-
-Press the X at the bottom to close.
+[https://github.com/SamSprung/SamSprung-Keyboard/wik](## SamSprung Keyboard)
 
 ## System Widget Panels
 
