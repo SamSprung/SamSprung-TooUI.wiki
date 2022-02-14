@@ -15,8 +15,6 @@ Before reporting an issue, please make sure to install any pending updates. This
 
 PayPal and Google Play donations are accepted. Donations are completely optional, but are greatly appreciated and fund the creation of new features. Please keep in mind that many of these features are the driving motivation for other apps, too.
 
-The final menu item is the current version identifier. This item does not perform any special actions.
-
 ### Permissions
 
 Accessibility will allow the navigation buttons to function. The accessibility service is strictly designed for user-initiated navigation. All accessibility actions are one way and do not read any information from the device.
