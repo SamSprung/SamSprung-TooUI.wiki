@@ -73,7 +73,7 @@ Clicking the "SamSprung" text will shut the navigation bar.
 
 Opening the phone while viewing an app will resume the app on screen. Exiting an app by returning to the drawer, home, or turning off the screen will place the app in the background. It can still be resumed through the recents button on the main screen.
 
-[https://github.com/SamSprung/SamSprung-Keyboard/wik](## SamSprung Keyboard)
+## [SamSprung Keyboard](https://github.com/SamSprung/SamSprung-Keyboard/wiki)
 
 ## System Widget Panels
 
