@@ -73,15 +73,13 @@ Opening the phone while viewing an app will resume the app on screen. Exiting an
 
 ## System Widget Panels
 
-The widget panels are launched from the drawer. Swipe from right to left to display the widget pages. 
+Widgets are added through the quick toggles menu. Tap the widget button to select and add a new widget. As widgets are added, you will automatically be taken to their page.
 
-Add a widget by clicking the widget button in the top right. Click a preview and it will be added to the current page (or next page if the current one is occupied).
+You can swipe from right to left through any other widgets you may have created, or swipe in the reverse direction to head back towards the app drawer.
 
-Click the trash can in the bottom right to delete the current widget. Views lock into place, so there is little risk of accidentally deleting a widget on any other page.
+By swiping to a particular widget and holding down on the widget quick toggle, the selected widget will be deleted.
 
-Long click the widget button to return to the app drawer or long click the delete button to return to the stock launcher with the app drawer closed. Turning off the screen will also exit the widget pages.
-
-Scroll between widgets by swiping right or left. There are as many pages as you can add widgets, but memory will eventually run out. All widgets are saved between uses.
+There are as many pages as you can add widgets, but memory will eventually run out. All widgets are saved between uses.
 
 ## Closing Remarks
 
