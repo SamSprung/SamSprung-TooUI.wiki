@@ -37,11 +37,11 @@ The list of apps are the ones that will be in your drawer. Toggle to hide. The a
 
 ## SamSprung Navigation
 
-Swipe up on the cover screen to reveal the app drawer. Much of the interface is obvious, but there are also some gestures.
+![Drawer Image](openingdrawer.png)
 
-Swipe right to left to open the widget panels. From the widget panel page, long press either button to exit the widget pages. More information about the widget panel is included in the section below.
+Swipe up on the cover screen to reveal the app drawer. Much of the app drawer is obvious, but it can also be swiped from right to left to view widgets. More information about the widget panel is included in the section below.
 
-Swipe left to right to reveal search, if accessibility in enabled. Once search results are shown, swipe in either direction to clear the search. Close the search by pressing the "DONE" button on the keyboard.
+Click the search button to search the app drawer, if accessibility in enabled. Once search results are shown, click the X in the search bar to clear results or close the search by pressing the "DONE" button on the keyboard.
 
 Swipe down to close the app drawer and return to the stock launcher view. This allows accessing the stock home screen and widgets. Swipe up at any time to return to the app drawer.
 
@@ -51,13 +51,13 @@ The quick toggles, in order of appearance, are WiFi / Data, Bluetooth, NFC, soun
 
 Notifications can be long clicked to open the activity assigned to them or clicked for available actions. All actions will apply to the main status bar, too. Keep that in mind before dismissing anything important.
 
-There are two forms of dismissing notifications. A cancelled notification is silenced, but still considered a pending notification and may reappear later. This is what happens when swiping a notification from the list. 
+There are two forms of dismissing notifications. A cancelled notification is silenced, but still considered a pending notification and may reappear later. This is what happens when swiping a notification from the list.
 
 A notification is marked seen when it can be confirmed that the recipient was shown the notification. Clicking a notification will reveal a dismiss button, when available, that will also mark the notification as seen.
 
 ## App Navigation Bar
 
-When launching an app, a navigation bar becomes available. Swipe up from the bottom to reveal the three buttons. 
+When launching an app, a navigation bar becomes available. Swipe up from the bottom to reveal the three buttons.
 
 The first (and the app icon) is the app drawer. Opening the app drawer will show your installed apps, but also includes a sliding drawer of its own. This drawer is where notifications are displayed and provides access to a collection of quick toggles. Toggle state is reflected on the drawer, along with the time and battery level for the device.
 
@@ -72,6 +72,8 @@ Opening the phone while viewing an app will resume the app on screen. Exiting an
 ## [SamSprung Keyboard](https://github.com/SamSprung/SamSprung-Keyboard/wiki)
 
 ## System Widget Panels
+
+![Widget Image](managewidget.png)
 
 Widgets are added through the quick toggles menu. Tap the widget button to select and add a new widget. As widgets are added, you will automatically be taken to their page.
 
