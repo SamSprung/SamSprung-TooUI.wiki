@@ -91,7 +91,7 @@ There are as many pages as you can add widgets, but memory will eventually run o
 
 ## Closing Remarks
 
-I may die poor, but it will be with dignity.
+Even if I should die poor, it will be with dignity.
 
 This project is free and open source, as this functionality was never meant to be locked. This app has only one paid feature. Donators can submit issues directly from the menu with a logcat already attached.
 
