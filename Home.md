@@ -7,6 +7,7 @@ This is the next innovation in cover screen apps. After pioneering app launching
 
 Settings -> Advanced features -> Side key -> Press and hold -> Wake Bixby  
 Settings -> Lock screen -> Screen lock type -> Fingerprints -> ON  
+Settings -> Biometrics and security -> Fingerprints -> Fingerprint always on -> OFF  
 Long press power to enable Bixby prompt, say unlock, use SamSprung normally  
 
 ## Initial SamSprung Setup
