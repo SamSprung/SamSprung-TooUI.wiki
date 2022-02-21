@@ -3,6 +3,12 @@ Now a complete home experience on the cover screen.
 
 This is the next innovation in cover screen apps. After pioneering app launching through the widget interface, this app has evolved into a full parallel launcher. It is now the only cover screen app to fully integrate with the stock launcher to provide all the functionality you would want without taking away any of the functionality you had.
 
+## Secure Lock Screen Setup
+
+Settings -> Advanced features -> Side key -> Press and hold -> Wake Bixby  
+Settings -> Lock screen -> Screen lock type -> Fingerprints -> ON  
+Long press power to enable Bixby prompt, say unlock, use SamSprung normally  
+
 ## Initial SamSprung Setup
 
 If you would like to prevent incompatibility with Settings, Developer Options provides a toggle to allow overlays. This presents some risk for untrustworthy apps to interact with your device settings and should only be enabled if you trust all apps with overlay permission.
