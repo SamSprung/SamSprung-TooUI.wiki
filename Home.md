@@ -19,6 +19,8 @@ Long press power to enable Bixby prompt, say unlock, use SamSprung normally
 Settings -> Battery and device care -> Battery -> Background usage limits -> Never sleeping apps -> +  
 Select SamSprung TooUI / SamSprung Keyboard -> Add
 
+### Configuration Overview
+
 When launching the app, only the main switch is required. Once you've provided overlay permission, turning on the screen with the device closed launches the app. That's it. No widget selection.
 
 The extended menu below the main toggle includes support and donation options. The first button displays the current build number and clicking it when it turns red will install updates. The second option will save or send a logcat, depending on whether you have access to automated reports. The last two options are for PayPal and Google Play donations, respectively.
