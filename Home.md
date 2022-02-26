@@ -10,6 +10,11 @@ Settings -> Lock screen -> Screen lock type -> Fingerprints -> ON
 Settings -> Biometrics and security -> Fingerprints -> Fingerprint always on -> OFF  
 Long press power to enable Bixby prompt, say unlock, use SamSprung normally  
 
+## Prevent Service Termination
+
+Settings -> Battery and device care -> Battery -> Background usage limits -> Never sleeping apps -> +  
+Select SamSprung TooUI / SamSprung Keyboard -> Add
+
 ## Initial SamSprung Setup
 
 If you would like to prevent incompatibility with Settings, Developer Options provides a toggle to allow overlays. This presents some risk for untrustworthy apps to interact with your device settings and should only be enabled if you trust all apps with overlay permission.
