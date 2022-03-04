@@ -66,7 +66,7 @@ Click the search button to search the app drawer, if accessibility in enabled. O
 
 Swipe down to close the app drawer and return to the stock launcher view. This allows accessing the stock home screen and widgets. Swipe up at any time to return to the app drawer.
 
-The app drawer includes a status bar, but it has been placed on thee bottom. Slide this bar up to reveal a collection of quick toggles and an unprompted fingerprint unlock (when a secure lock screen is enabled). Registering a fingerprint with this window open will unlock the device and avoid any further prompts until the device is locked again.
+The app drawer includes a status bar, but it has been placed on thee bottom. Slide this bar up to reveal a collection of quick toggles and an unprompted fingerprint unlock (when a secure lock screen is enabled). Registering a fingerprint with this window open will unlock the device and avoid further prompts until the device is locked.
 
 The quick toggles, in order of appearance, are WiFi / Data, Bluetooth, NFC, sound, do not disturb (DnD), and flashlight. Clicking any one of the toggles will change its current state or provide the necessary options to do so.
 
