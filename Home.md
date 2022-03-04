@@ -26,9 +26,9 @@ The extended menu below the main toggle includes support and donation options. T
 
 ![Support Image](supportitems.png)
 
-Before reporting an issue, please make sure to install any pending updates. This can be done simply by launching the settings page. A popup will appear if there is a new update. The app (and cover overlay) will resume once it is installed.
+Before reporting an issue, please make sure to install any pending updates. Checking can be done simply by launching the settings page. The button in the top left will flash red to notify of an update. The service will resume once it is installed.
 
-PayPal and Google Play donations are accepted. Donations are completely optional, but are greatly appreciated and fund the creation of new features. Please keep in mind that many of these features are the inspiration for other apps, too.
+PayPal and Google Play donations are accepted. Donations are optional, but are greatly appreciated and fund the creation of new features. Please keep in mind that many of these features are the inspiration for other apps, too.
 
 ### Permissions
 
@@ -60,19 +60,23 @@ The list of apps are the ones that will be in your drawer. Toggle to hide. The a
 
 Swipe up on the cover screen to reveal the app drawer. Much of the app drawer is obvious, but it can also be swiped from right to left to view widgets. More information about the widget panel is included in the section below.
 
+Swiping from left to right on the app drawer will reveal the notification page. This is explained in more detail below.
+
 Click the search button to search the app drawer, if accessibility in enabled. Once search results are shown, click the X in the search bar to clear results or close the search by pressing the "DONE" button on the keyboard.
 
 Swipe down to close the app drawer and return to the stock launcher view. This allows accessing the stock home screen and widgets. Swipe up at any time to return to the app drawer.
 
-The app drawer includes a status bar, but it has been placed on thee bottom. Slide this bar up to reveal a collection of quick toggles and notifications.
+The app drawer includes a status bar, but it has been placed on thee bottom. Slide this bar up to reveal a collection of quick toggles and an unprompted fingerprint unlock (with a secure lock screen enabled).
 
 The quick toggles, in order of appearance, are WiFi / Data, Bluetooth, NFC, sound, do not disturb (DnD), and flashlight. Clicking any one of the toggles will change its current state or provide the necessary options to do so.
 
-Notifications can be long clicked to open the activity assigned to them or clicked for available actions. All actions will apply to the main status bar, too. Keep that in mind before dismissing anything important.
+## Notification Page
 
-There are two forms of dismissing notifications. A cancelled notification is silenced, but still considered a pending notification and may reappear later. This is what happens when swiping a notification from the list.
+Notifications can be long clicked to read them aloud or clicked for available actions. All actions will apply to the notification, too. Keep that in mind before doing anything important.
 
-A notification is marked seen when it can be confirmed that the recipient was shown the notification. Clicking a notification will reveal a dismiss button, when available, that will also mark the notification as seen.
+If an image is included with the notification, clicking it will expand a preview. Some notifications, such as those for a screenshot, will also replace their icon with a preview of the image.
+
+The buttons that appear on the right of a notification are dismiss and launch from top to bottom. Dismiss will cancel the notification from the status bar and SamSprung. Launch will execute the activity associated with the notification.
 
 ## App Navigation Bar
 
