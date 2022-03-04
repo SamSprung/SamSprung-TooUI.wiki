@@ -82,13 +82,13 @@ The buttons that appear on the right of a notification are dismiss and launch fr
 
 When launching an app, a navigation bar becomes available. Swipe up from the bottom to reveal the three buttons.
 
-The first (and the app icon) is the app drawer. Opening the app drawer will show your installed apps, but also includes a sliding drawer of its own. This drawer is where notifications are displayed and provides access to a collection of quick toggles. Toggle state is reflected on the drawer, along with the time and battery level for the device.
+The first (finger swipe) icon will close the drawer. As you will quickly realize, swiping the drawer away with such a limited area can be extremely difficult. This button will simplify that process considerably.
 
-The second (the house) is the home button. This is used from any app or the drawer to return to the stock cover screen. This is an effective means to retain access to the collection of professional widgets provided with the phone, rather than attempt to replace them with imitations.
+The second button (and the app icon) is the app drawer. Opening the app drawer will show your installed apps, but also includes a sliding drawer of its own. This drawer is where notifications are displayed and provides access to a collection of quick toggles. Toggle state is reflected on the drawer, along with the time and battery level for the device.
 
-The third (the arrow) is the back button. This can be used to simulate pressing the system button when accessibility is enabled. Without accessibility, it will simply return the app in use to a fresh launch state.
+The third button (the house) is the home button. This is used from any app or the drawer to return to the stock cover screen. This is an effective means to retain access to the collection of professional widgets provided with the phone, rather than attempt to replace them with imitations.
 
-Clicking the "SamSprung" text will shut the navigation bar.
+The final button (the arrow) is the back button. This can be used to simulate pressing the system button when accessibility is enabled. Without accessibility, it will simply return the app in use to a fresh launch state.
 
 Opening the phone while viewing an app will resume the app on screen. Exiting an app by returning to the drawer, home, or turning off the screen will place the app in the background. It can still be resumed through the recents button on the main screen.
 
