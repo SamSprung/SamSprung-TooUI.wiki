@@ -80,6 +80,8 @@ The buttons that appear on the right of a notification are dismiss and launch fr
 
 ## App Navigation Bar
 
+![Navigation Image](appnavigation.png)
+
 When launching an app, a navigation bar becomes available. Swipe up from the bottom to reveal the three buttons.
 
 The first (finger swipe) icon will close the drawer. As you will quickly realize, swiping the drawer away with such a limited area can be extremely difficult. This button will simplify that process considerably.
