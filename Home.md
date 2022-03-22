@@ -66,9 +66,9 @@ Swiping from left to right on the app drawer will reveal the notification page. 
 
 Click the search button to search the app drawer, if accessibility in enabled. Once search results are shown, click the X in the search bar to clear results or close the search by pressing the "DONE" button on the keyboard.
 
-Swipe down to close the app drawer and return to the stock launcher view. This allows accessing the stock home screen and widgets. Swipe up at any time to return to the app drawer.
+Swipe down to close the app drawer and return to the stock launcher view. This allows accessing the stock launcher and widgets. Swipe the bar up or click the icon to return to the app drawer at any time.
 
-The app drawer includes a status bar, but it has been placed on the bottom. Slide this bar up to reveal a collection of quick toggles and fingerprint unlock status.
+The app drawer includes a status bar, but it has been placed on the bottom. Slide this bar up or tap it to reveal a collection of quick toggles and the fingerprint unlock status.
 
 The quick toggles, in order of appearance, are WiFi / Data, Bluetooth, NFC, sound, do not disturb (DnD), and flashlight. Clicking any one of the toggles will change its current state or provide the necessary options to do so.
 
