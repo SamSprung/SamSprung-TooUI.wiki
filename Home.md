@@ -114,6 +114,6 @@ There are as many pages as you can add widgets, but memory will eventually run o
 
 Even if I should die poor, it will be with dignity.
 
-This project is free and open source, as this functionality was never meant to be locked. This app does not include a keyboard, as this is the only paid feature. The keyboard also works with other launchers, so the fee covers the cost of testing and maintaining universal compatibility.
+This project is free and open source, as this functionality was never meant to be locked. This app does not include a keyboard, as a keyboard is the only paid feature. The keyboard also works with other launchers, so the fee covers the cost of testing and maintaining universal compatibility.
 
 There are a number of other features that are not visible when using SamSprung, but play a large role in making it run. These features, some proprietary, have been written or modified specifically for this project. Steal them if you must, but don't think it goes unnoticed.
