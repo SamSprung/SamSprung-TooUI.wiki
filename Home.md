@@ -58,7 +58,9 @@ The list of apps are the ones that will be in your drawer. Toggle to hide. The a
 
 ![Drawer Image](openingdrawer.png)
 
-Swipe up on the cover screen to reveal the app drawer. Much of the app drawer is obvious, but it can also be swiped from right to left to view widgets. More information about the widget panel is included in the section below.
+Swipe up on the bar at the bottom of the cover screen or tap the icon to reveal the app drawer. The bar and icon will disappear after 3 seconds of inactivity. Tap the bottom of the screen to show the bar and icon again.
+
+The drawer can be swiped from right to left to view widgets. More information about the widget panel is included in the section below.
 
 Swiping from left to right on the app drawer will reveal the notification page. This is explained in more detail below.
 
@@ -66,7 +68,7 @@ Click the search button to search the app drawer, if accessibility in enabled. O
 
 Swipe down to close the app drawer and return to the stock launcher view. This allows accessing the stock home screen and widgets. Swipe up at any time to return to the app drawer.
 
-The app drawer includes a status bar, but it has been placed on thee bottom. Slide this bar up to reveal a collection of quick toggles and an unprompted fingerprint unlock (when a secure lock screen is enabled). Registering a fingerprint with this window open will unlock the device and avoid further prompts until the device is locked.
+The app drawer includes a status bar, but it has been placed on the bottom. Slide this bar up to reveal a collection of quick toggles and fingerprint unlock status.
 
 The quick toggles, in order of appearance, are WiFi / Data, Bluetooth, NFC, sound, do not disturb (DnD), and flashlight. Clicking any one of the toggles will change its current state or provide the necessary options to do so.
 
