@@ -38,9 +38,9 @@ Accessibility will allow the navigation buttons to function. The accessibility s
 
 Notifications will enable the Android notification listener service. This is a lightweight and recently reliable method to retrieve notification content and interact with it. This service cooperates with accessibility to provide better notifications.
 
-Usage statistics will allow the drawer to sort the app list by most recently used apps. This is done based on the last hour. When enabling this option, you will see your most recently used apps move to the bottom of the list on the bottom of the page.
+Usage statistics will allow the drawer to sort the app list by most recently used apps. This is done based on the last hour. When enabling this option, you will see your most recently used apps move to the beginning of the drawer.
 
-Write settings allows launching apps that would otherwise crash due to incompatible configurations. All workarounds used are meant to be temporary and are reset whenever they are no longer required.
+Permissions are also requested for files and media to display your selected wallpaper in place of a blank background and for location to allow toggling Bluetooth using the quick panels. Again, these are optional permissions.
 
 ### UI Options
 
