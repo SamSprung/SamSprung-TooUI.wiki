@@ -80,6 +80,14 @@ If an image is included with the notification, clicking it will expand a preview
 
 The buttons that appear on the right of a notification are dismiss and launch from top to bottom. Dismiss will cancel the notification from the status bar and SamSprung. Launch will execute the activity associated with the notification.
 
+## Settings Workaround
+
+![Settings Panel Image](settingspanel.png)
+
+When launching a notification that opens Settings, panels become locked to the cover screen. This means that pressing the home button alone cannot clear them from the screen.
+
+To close a Settings panel launched from a notification, simply press the back button in the top left. This can be done before or after using the home navigation button.
+
 ## App Navigation Bar
 
 ![Navigation Image](appnavigation.png)
