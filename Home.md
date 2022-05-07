@@ -21,13 +21,15 @@ Before reporting an issue, please make sure to install any pending updates. Upda
 
 PayPal and Google Play donations are accepted. Donations are optional, but are greatly appreciated and fund the creation of new features. Please keep in mind that many of these features are the inspiration for other apps, too.
 
-If you would like to prevent incompatibility with Settings, Developer Options provides a toggle to allow overlays. This presents some risk for untrustworthy apps to interact with your device settings and should only be enabled if you trust all apps with overlay permission.
-
 ### Secure Lock Screen Setup
 
 Settings -> Lock screen -> Screen lock type -> Fingerprints -> ON  
 (Optional) Settings -> Biometrics and security -> Fingerprints -> Fingerprint always on -> OFF  
 When launching an app, you will be prompted for fingerprint authentication
+
+### System Settings Overlay
+
+If you would like to prevent incompatibility with Settings, Developer Options provides a toggle to allow overlays. This presents some risk for untrustworthy apps to interact with your device settings and should only be enabled if you trust all apps with overlay permission.
 
 ### Prevent Service Termination
 
@@ -60,13 +62,37 @@ The keyboard option will display the current install state of the added keyboard
 
 ![Configuration Image](draweroptions.png)
 
-The toggle button allows customizing the drawer as a list with text or a grid of icons. Click the button to swap between options.
+If storage permission is provided, your wallpaper will also be used as a background in both the settings page and on the cover screen. This allows you to retain the personalization you've already done.
+
+Expanding the cover settings panel will display a collection of theme and general cover settings. This includes the color for menus and buttons, placement of the icon, light or dark theme, and the available quick toggles.
 
 The color bar is a theme option. Click the bar to reveal the sliders and customize your theme. There are no preset themes. The color you choose will be used throughout the various menus and icons of the cover interface.
 
-If storage permission is provided, your wallpaper will also be used as a background in both the settings page and on the cover screen. This allows you to retain the personalization you've already done.
+Expanding the drawer options panel will reveal settings for how the drawer is opened and after it is visible.
 
-The list of apps are the ones that will be in your drawer. Toggle to hide. The app lists update with install and uninstall actions, so they will always remain current. Apps are shown by default, so return any time to hide them.
+Touch feedback controls whether or not buttons and selections will cause a short vibration.
+
+Drawer gesture determines if the drawer can be opened by sliding it up. Disabling this improves compatibility with apps that already use a swipe gesture on the cover screen, such as Samsung Pay.
+
+Apps per row will set the number of apps can allow apps to be spaced further apart, while the default option is to automatically fit the most apps that will still respect the predetermined margins.
+
+The app search bar allows filtering the displayed apps using a text search. This requires some method to input text and disabling it will remove the search bar from the drawer to free up space.
+
+The wallpaper options allow setting a wallpaper separate from the default cover screen background. This supports both static and animated wallpapers that can be blurred to prevent making the drawer hard to read.
+
+Screen timeout is the length of delay before the screen is allowed to automatically go to sleep. This overrides the default both in and out of the drawer, so keep that in mind when setting the time.
+
+The toggle button allows customizing the drawer format as a list with text or a grid of icons. Click the button to swap between options. The button shows the current option, followed by the option that is selected by switching.
+
+### Notification Options
+
+Notification snooze length is how long to silence notifications that cannot be dismissed. This would include ongoing notifications and those that require specific interaction before they can be removed.
+
+### App Display Options
+
+The list of apps are the ones that will be in your drawer. This list will expand when scrolled or tapped.
+
+Toggling the switch next to an app will either hide (off) or show (on) the app in the cover screen drawer. As apps are installed or removed, this list will update. All apps are enabled by default.
 
 ## SamSprung Navigation
 
