@@ -11,15 +11,13 @@ When launching the app, only the main switch is required. Once you've provided o
 
 The bar below the main switch includes support and donation options. The first button displays the current build number and will turn red when an update is available. Clicking it will install the new version.
 
-The middle button(s) are for donations. Google Play users will only be able to use Google Play, but GitHub users will also have a PayPal option.
+The middle button(s) are for donations. Google Play users will only be able to use Google Play, but GitHub users will also have a PayPal option. Donations are optional, but are greatly appreciated and fund the creation of new features. Please keep in mind that much of what you see in other cover screen apps is the result of this one. There are no restrictions on this app, meaning you are not required to unlock any features or subscribe to receive new ones.
 
 The final button is to report bugs or request help. If you choose to provide contact details, an issue will automatically be submitted. If you would prefer to submit the issue using a GitHub account, the form will open a new issue page on GitHub. A logcat will already be copied to the clipboard and can be pasted in the logcat box.
 
 ![Support Image](supportitems.png)
 
 Before reporting an issue, please make sure to install any pending updates. Updates are checked simply by launching the settings page. The button in the top left will flash red to notify of an update.
-
-PayPal and Google Play donations are accepted. Donations are optional, but are greatly appreciated and fund the creation of new features. Please keep in mind that many of these features are the inspiration for other apps, too.
 
 ### Secure Lock Screen Setup
 
