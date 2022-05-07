@@ -52,6 +52,8 @@ By default, the Bluetooth toggle will be disabled. Bluetooth requires location a
 
 ### Configuration Overview
 
+![Configuration Image](configurationitems.png)
+
 For GitHub users, enabling the preview builds option will check for pre-release updates. Google Play users and those who do not enable this option will only receive stable updates from the original download location.
 
 The keyboard option will display the current install state of the added keyboard. Clicking this button will open Google Play to install the keyboard (https://play.google.com/store/apps/details?id=com.eightbit.samsprung.ime).
@@ -83,6 +85,8 @@ Screen timeout is the length of delay before the screen is allowed to automatica
 The toggle button allows customizing the drawer format as a list with text or a grid of icons. Click the button to swap between options. The button shows the current option, followed by the option that is selected by switching.
 
 ### Notification Options
+
+![Notification Image](notificationitem.png)
 
 Notification snooze length is how long to silence notifications that cannot be dismissed. This would include ongoing notifications and those that require specific interaction before they can be removed.
 
