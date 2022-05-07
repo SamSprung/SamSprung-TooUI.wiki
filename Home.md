@@ -7,6 +7,20 @@ Coming from Android 11? This application is fully compatible with Samsung Health
 
 ## Initial SamSprung Setup
 
+When launching the app, only the main switch is required. Once you've provided overlay permission, turning on the screen with the device closed launches the app. That's it. No widget selection.
+
+The bar below the main switch includes support and donation options. The first button displays the current build number and will turn red when an update is available. Clicking it will install the new version.
+
+The middle button(s) are for donations. Google Play users will only be able to use Google Play, but GitHub users will also have a PayPal option.
+
+The final button is to report bugs or request support. Clicking it will open a form. If you choose to provide contact details, the issue will automatically be submitted. If you would prefer to submit the issue using a GitHub account, a page will open that allows filling out the form on GitHub directly. A logcat will already be copied to the clipboard and can be pasted in the logcat box.
+
+![Support Image](supportitems.png)
+
+Before reporting an issue, please make sure to install any pending updates. Updates are checked simply by launching the settings page. The button in the top left will flash red to notify of an update.
+
+PayPal and Google Play donations are accepted. Donations are optional, but are greatly appreciated and fund the creation of new features. Please keep in mind that many of these features are the inspiration for other apps, too.
+
 If you would like to prevent incompatibility with Settings, Developer Options provides a toggle to allow overlays. This presents some risk for untrustworthy apps to interact with your device settings and should only be enabled if you trust all apps with overlay permission.
 
 ### Secure Lock Screen Setup
@@ -20,29 +34,27 @@ When launching an app, you will be prompted for fingerprint authentication
 Settings -> Battery and device care -> Battery -> Background usage limits -> Never sleeping apps -> +  
 Select SamSprung TooUI / SamSprung Keyboard -> Add
 
-### Configuration Overview
-
-When launching the app, only the main switch is required. Once you've provided overlay permission, turning on the screen with the device closed launches the app. That's it. No widget selection.
-
-The extended menu below the main toggle includes support and donation options. The first button displays the current build number and will turn red when an update is available. Clicking it will install the new version. The second option will save or send a logcat, depending on whether you have access to automated reports. The last two options are for PayPal and Google Play donations.
-
-![Support Image](supportitems.png)
-
-Before reporting an issue, please make sure to install any pending updates. Checking can be done simply by launching the settings page. The button in the top left will flash red to notify of an update. The service will resume once it is installed.
-
-PayPal and Google Play donations are accepted. Donations are optional, but are greatly appreciated and fund the creation of new features. Please keep in mind that many of these features are the inspiration for other apps, too.
-
 ### Permissions
 
 ![Permission Image](permissionitems.png)
 
-Accessibility will allow the navigation buttons to function. The accessibility service is strictly designed for user-initiated navigation. All accessibility actions are one way and do not read any information from the device.
-
 Notifications will enable the Android notification listener service. This is a lightweight and recently reliable method to retrieve notification content and interact with it. This service cooperates with accessibility to provide better notifications.
 
-Usage statistics will allow the drawer to sort the app list by most recently used apps. This is done based on the last hour. When enabling this option, you will see your most recently used apps move to the beginning of the drawer.
+Voice launch provides the necessary permission to allow launching apps by long pressing the icon on the cover screen.
 
-Permissions are also requested for files and media to display your selected wallpaper in place of a blank background and for location to allow toggling Bluetooth using the quick panels. Again, these are optional permissions.
+Accessibility will allow the back navigation button to function. The accessibility service is strictly designed for user-initiated navigation. All accessibility actions are one way and do not read any information from the device.
+
+Usage access will allow the drawer to sort the app list by most recently used apps. This is done based on the last hour. When enabling this option, you will see your most recently used apps move to the beginning of the drawer.
+
+Permissions are also requested for files and media to display your selected wallpaper in place of a blank background.
+
+By default, the Bluetooth toggle will be disabled. Bluetooth requires location access and will prompt for permission when enabling this toggle. This is optional, but the toggle will not be available until enabled.
+
+### Configuration Overview
+
+Enabling the preview builds option will check for pre-release updates. This is only available if you have downloaded the version on GitHub. Google Play users and those who do not enable this option will only receive stable updates.
+
+The keyboard option will display the current install state of the added keyboard. Clicking this button will open Google Play to install the keyboard (https://play.google.com/store/apps/details?id=com.eightbit.samsprung.ime).
 
 ### UI Options
 
