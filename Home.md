@@ -13,7 +13,7 @@ The bar below the main switch includes support and donation options. The first b
 
 The middle button(s) are for donations. Google Play users will only be able to use Google Play, but GitHub users will also have a PayPal option.
 
-The final button is to report bugs or request support. Clicking it will open a form. If you choose to provide contact details, the issue will automatically be submitted. If you would prefer to submit the issue using a GitHub account, a page will open that allows filling out the form on GitHub directly. A logcat will already be copied to the clipboard and can be pasted in the logcat box.
+The final button is to report bugs or request help. If you choose to provide contact details, an issue will automatically be submitted. If you would prefer to submit the issue using a GitHub account, the form will open a new issue page on GitHub. A logcat will already be copied to the clipboard and can be pasted in the logcat box.
 
 ![Support Image](supportitems.png)
 
