@@ -52,7 +52,7 @@ By default, the Bluetooth toggle will be disabled. Bluetooth requires location a
 
 ### Configuration Overview
 
-Enabling the preview builds option will check for pre-release updates. This is only available if you have downloaded the version on GitHub. Google Play users and those who do not enable this option will only receive stable updates.
+For GitHub users, enabling the preview builds option will check for pre-release updates. Google Play users and those who do not enable this option will only receive stable updates from the original download location.
 
 The keyboard option will display the current install state of the added keyboard. Clicking this button will open Google Play to install the keyboard (https://play.google.com/store/apps/details?id=com.eightbit.samsprung.ime).
 
