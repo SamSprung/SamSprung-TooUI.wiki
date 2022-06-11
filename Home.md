@@ -3,7 +3,8 @@ A complete home experience on the cover screen.
 
 This is the next innovation in cover screen apps. After pioneering app launching through the widget interface, this app has evolved into a full parallel launcher. It is now the only cover screen app to fully integrate with the stock launcher to provide all the functionality you would want without taking away any of the functionality you had.
 
-SamSprung is NOT a widget and will NOT appear in Settings. Compatible with Samsung Health.
+Important: THIS IS NOT A COVER SCREEN WIDGET
+Compatible with Samsung Health and lock screens.
 
 ## Initial SamSprung Setup
 
