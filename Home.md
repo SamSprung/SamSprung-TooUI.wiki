@@ -6,6 +6,9 @@ This is the next innovation in cover screen apps. After pioneering app launching
 Important: THIS IS NOT A COVER SCREEN WIDGET  
 Compatible with Samsung Health and lock screens.
 
+Notice: The bottom of the screen is blocked by the app drawer / navigation bar when active / visible. 
+Please allow 3 seconds for the the bar to be hidden before running to submit an issue or poor review.
+
 ## Initial SamSprung Setup
 
 When launching the app, only the main switch is required. Once you've provided overlay permission, turning on the screen with the device closed launches the app. That's it. No widget selection.
