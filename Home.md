@@ -6,7 +6,7 @@ This is the next innovation in cover screen apps. After pioneering app launching
 Important: THIS IS NOT A COVER SCREEN WIDGET  
 Compatible with Samsung Health and lock screens.
 
-Notice: The bottom of the screen is blocked by the navigation bar when launching apps. Please allow 3 seconds for the the bar to be hidden to use bottom menus.
+Notice: Bottom menus may be blocked by the navigation bar when launching apps. Please allow 3 seconds for the the bar to be hidden before reporting a problem.
 
 ## Initial SamSprung Setup
 
