@@ -6,7 +6,7 @@ This is the next innovation in cover screen apps. After pioneering app launching
 Important: THIS IS NOT A COVER SCREEN WIDGET  
 Compatible with Samsung Health and lock screens.
 
-Notice: The bottom of the screen is blocked by the app drawer / navigation bar when active / visible. 
+Notice: The bottom of the screen is blocked by the app drawer / navigation bar when active / visible.  
 Please allow 3 seconds for the the bar to be hidden before running to submit an issue or poor review.
 
 ## Initial SamSprung Setup
